@@ -163,11 +163,10 @@ are NOT source bumps, so refresh by hand with `--force <key>`.
 ### No dependent hash; build-verified only (`BUILD_ATTRS`)
 
 These have no source-derived hash literal. The step still builds them after a bump and holds the bump
-when the build fails (the cmux class).
+when the build fails (the cmux 0.65.1 class).
 
 | nvfetcher key                                                               | Built attr (aarch64-darwin only marked \*)                    |
 | --------------------------------------------------------------------------- | ------------------------------------------------------------- |
-| `cmux`                                                                      | `cmux` \*                                                     |
 | `logseq`                                                                    | `logseq` \*                                                   |
 | `eclipse-java`                                                              | `eclipse-java` \*, `eclipse-with-gradleimport` \*             |
 | `lombok`                                                                    | `eclipse-with-gradleimport` \*                                |

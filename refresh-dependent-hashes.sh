@@ -90,7 +90,6 @@ set -euo pipefail
 declare -gA BUILD_ATTRS=(
   ["bat-gherkin-syntax"]="bat-gherkin-syntax"
   ["bunny"]="yaziPlugins-bunny"
-  ["cmux"]="cmux"
   ["eclipse-java"]="eclipse-java eclipse-with-gradleimport"
   ["gh-stack"]="gh-stack"
   ["glowm"]="glowm"

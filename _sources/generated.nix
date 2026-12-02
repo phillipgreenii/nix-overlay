@@ -30,14 +30,6 @@
     };
     date = "2026-10-20";
   };
-  cmux = {
-    pname = "cmux";
-    version = "0.65.2.2";
-    src = fetchurl {
-      url = "https://github.com/manaflow-ai/cmux/releases/download/v0.65.2.2/cmux-macos.dmg";
-      sha256 = "sha256-GOiEjhnU4I/wrvsw8YD9s+r7PzLws2E5Q1GljlBdOX8=";
-    };
-  };
   eclipse-java = {
     pname = "eclipse-java";
     version = "2026-06-R";

@@ -1,14 +1,3 @@
-# cmux macOS .dmg. Version pinned with nvchecker's `manual` source
-# (`src.manual`), so the nightly updater does not auto-bump it (operator ruling
-# 2026-10-13). The pin used to stay at 0.65.0 because the 0.65.1+ APFS image
-# contains relative symlinks inside the app bundle that plain `7zz x` rejects;
-# packages/cmux now extracts with `7zz x -sns- -snld` (see its comments), so
-# the pin can move. To bump: edit `src.manual` and run nvfetcher for this entry;
-# to unpin, restore `src.github = "manaflow-ai/cmux"` and `src.prefix = "v"`.
-[cmux]
-src.manual = "0.65.2.2"
-fetch.url = "https://github.com/manaflow-ai/cmux/releases/download/v$ver/cmux-macos.dmg"
-
 # Logseq desktop app (the 2.x "DB version") macOS arm64 .dmg. nixpkgs carries
 # only 0.10.15 (the legacy file-based version), so 2.x is repackaged here.
 #
@@ -46,10 +35,10 @@ fetch.url = "https://download.eclipse.org/technology/epp/downloads/release/2026-
 # Project Lombok's javaagent jar, baked into the composed Eclipse so JDT's ECJ
 # compiler recognizes Lombok annotations (see packages/eclipse-with-gradleimport).
 # VERSION DISCOVERY via Maven Central's maven-metadata.xml, ARTIFACT via the same
-# host (the cmux "discover-then-override" model: src.* discovers, fetch.url is the
+# host (the "discover-then-override" model: src.* discovers, fetch.url is the
 # real download).
 #
-# NOT the cmux `src.github` model: lombok publishes NO GitHub "releases"
+# NOT the `src.github` model: lombok publishes NO GitHub "releases"
 # (api.github.com/.../releases/latest -> 404), so nvfetcher's github source (which
 # is CheckGitHubRelease) errors out. It only tags even/stable patches on GitHub
 # (v1.18.46, v1.18.44, ...); odd numbers (1.18.47) are edge/dev builds absent from
@@ -82,7 +71,7 @@ fetch.github = "atani/glowm"
 
 # github/gh-stack is a `gh` extension (native Stacked PRs went GA 2026-10-06,
 # but the stack CLI is still a separate 0.x extension, not part of core gh).
-# Pin the release tag manually (like eclipse-java/cmux above) so the nightly
+# Pin the release tag manually (like eclipse-java above) so the nightly
 # updater never auto-bumps it: 0.x releases can change behaviour and on-disk
 # state (v0.2.0 moved stack tracking storage) and the vendored ZR SKILL.md is
 # hand-synced, so bumps are reviewed together. fetch.github fetches that exact

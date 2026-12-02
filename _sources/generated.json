@@ -41,21 +41,6 @@
         },
         "version": "8f3f84e20ea0545d032c134cf184784eaff55d13"
     },
-    "cmux": {
-        "cargoLock": null,
-        "date": null,
-        "extract": null,
-        "name": "cmux",
-        "passthru": null,
-        "pinned": false,
-        "src": {
-            "name": null,
-            "sha256": "sha256-GOiEjhnU4I/wrvsw8YD9s+r7PzLws2E5Q1GljlBdOX8=",
-            "type": "url",
-            "url": "https://github.com/manaflow-ai/cmux/releases/download/v0.65.2.2/cmux-macos.dmg"
-        },
-        "version": "0.65.2.2"
-    },
     "eclipse-java": {
         "cargoLock": null,
         "date": null,

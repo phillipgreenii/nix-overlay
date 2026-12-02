@@ -114,9 +114,9 @@ write_generated_json() {
   printf 'pinned bytes' >"$artifact"
   local sri
   sri=$(nix hash file --type sha256 --sri "$artifact")
-  write_generated_json cmux "" "$sri"
+  write_generated_json eclipse-java "" "$sri"
   cd "${TEST_DIR}"
-  run verify_pinned_hash cmux "$artifact"
+  run verify_pinned_hash eclipse-java "$artifact"
   [ "$status" -eq 0 ]
 }
 
@@ -128,9 +128,9 @@ write_generated_json() {
   printf 'the originally pinned bytes' >"$other"
   local sri
   sri=$(nix hash file --type sha256 --sri "$other")
-  write_generated_json cmux "" "$sri"
+  write_generated_json eclipse-java "" "$sri"
   cd "${TEST_DIR}"
-  run verify_pinned_hash cmux "$artifact"
+  run verify_pinned_hash eclipse-java "$artifact"
   [ "$status" -eq 1 ]
   [[ "$output" == *"does not match nvfetcher-pinned"* ]]
 }
@@ -140,7 +140,7 @@ write_generated_json() {
   printf 'bytes' >"$artifact"
   write_generated_json someotherkey "" "sha256-AAAA"
   cd "${TEST_DIR}"
-  run verify_pinned_hash cmux "$artifact"
+  run verify_pinned_hash eclipse-java "$artifact"
   [ "$status" -eq 1 ]
   [[ "$output" == *"could not extract recorded SRI"* ]]
 }
@@ -275,8 +275,8 @@ write_manifest_for() {
   run checksum_file_for logseq
   [ "$output" = "SHA256SUMS.txt" ]
 
-  # cmux has no override, so it must resolve to the historical default.
-  run checksum_file_for cmux
+  # eclipse-java has no override, so it must resolve to the historical default.
+  run checksum_file_for eclipse-java
   [ "$output" = "checksums.txt" ]
 }
 

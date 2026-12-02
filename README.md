@@ -29,8 +29,6 @@ After that, `pkgs.phillipgreenii.bat-gherkin-syntax`, `pkgs.phillipgreenii.pint`
 | Name                                         | Platforms      | Source                                                                                                 |
 | -------------------------------------------- | -------------- | ------------------------------------------------------------------------------------------------------ |
 | `phillipgreenii.bat-gherkin-syntax`          | unix           | [keith-hall/SublimeGherkinSyntax](https://github.com/keith-hall/SublimeGherkinSyntax)                  |
-| `phillipgreenii.cmux`                        | aarch64-darwin | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux)                                                |
-| `phillipgreenii.cmux-cli`                    | aarch64-darwin | (in this repo, `packages/cmux-cli`: the CLI inside the cmux app, installed as `cmux-cli`)              |
 | `phillipgreenii.eclipse-java`                | aarch64-darwin | [Eclipse EPP 2026-06-R .dmg](https://download.eclipse.org/technology/epp/downloads/release/2026-06/R/) |
 | `phillipgreenii.eclipse-gradleimport-plugin` | aarch64-darwin | (in this repo, `packages/eclipse-gradleimport-plugin`)                                                 |
 | `phillipgreenii.eclipse-with-gradleimport`   | aarch64-darwin | (composed: `eclipse-java` + `eclipse-gradleimport-plugin`)                                             |
@@ -82,7 +80,6 @@ Per-upstream method assignment (the `METHODS` table; audit dates are those recor
 
 | Upstream (METHODS key)                  | Method                         | Audit      | Notes                                                                                                                                                                                                              |
 | --------------------------------------- | ------------------------------ | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `cmux` (`manaflow-ai/cmux`)             | `none-no-provenance-published` | 2026-06-18 | `cmux-macos.dmg` has no attestation and no `.dmg.sig`. The `cmuxd-remote-checksums.txt` published alongside covers a _different_ product (cmuxd-remote), not the cmux app.                                         |
 | `eclipse-java` (`download.eclipse.org`) | `none-no-provenance-published` | 2026-07-21 | The Eclipse EPP `.dmg` is served from `download.eclipse.org` (not GitHub, so no `gh attestation`); no `.dmg.sig` / cosign signature is published next to the artifact.                                             |
 | `lombok` (Maven Central)                | `none-no-provenance-published` | 2026-07-22 | Maven Central publishes a detached PGP `.asc` and per-file `.sha1`/`.md5`, but none of the mechanized methods fit (no `checksums.txt`, GPG rather than cosign), so the gap is logged and the SRI pin is the proof. |
 | `logseq` (`logseq/logseq`)              | `checksums`                    | 2026-07-28 | No GitHub attestation and no cosign signature, but the release publishes a `SHA256SUMS.txt` manifest, which the script checks against the pinned hash. Not a provenance gap.                                       |

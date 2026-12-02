@@ -9,10 +9,6 @@
 #
 # Per-upstream methods (audit 2026-06-18 — re-audit if upstream changes
 # release pipeline):
-#   cmux         — none-no-provenance-published (manaflow-ai/cmux ships
-#                  cmux-macos.dmg + appcast.xml; no attestation, no
-#                  .dmg.sig, and the cmuxd-remote-checksums.txt covers a
-#                  different product, not cmux-macos.dmg)
 #   eclipse-java — none-no-provenance-published (audit 2026-07-21). The Eclipse
 #                  EPP .dmg is served from download.eclipse.org, not GitHub, so
 #                  `gh attestation` does not apply, and no .dmg.sig / cosign
@@ -74,7 +70,6 @@ set -euo pipefail
 
 # --- per-upstream method config (audit-time decision; 2026-06-18) ---
 declare -A METHODS=(
-  ["cmux"]="none-no-provenance-published"
   ["eclipse-java"]="none-no-provenance-published"
   ["lombok"]="none-no-provenance-published"
   ["logseq"]="checksums"
@@ -92,9 +87,8 @@ declare -A METHODS=(
   ["bunny"]="git-source"
   ["icons-brew"]="git-source"
 )
-declare -A REPOS=(
-  ["cmux"]="manaflow-ai/cmux"
-)
+# No upstream currently uses the `attestation` method, so REPOS is empty.
+declare -A REPOS=()
 
 # Per-upstream basename of the release-dir hash manifest used by the `checksums`
 # method. Upstreams do not agree on this name (logseq ships `SHA256SUMS.txt`),
