@@ -85,10 +85,10 @@
   };
   logseq = {
     pname = "logseq";
-    version = "2.0.2";
+    version = "2.0.4";
     src = fetchurl {
-      url = "https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-darwin-arm64-2.0.2.dmg";
-      sha256 = "sha256-uaFrbd7xZZqjwjAc43oDNjd2RLvxAWBR49GdGmZ3YxQ=";
+      url = "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-darwin-arm64-2.0.4.dmg";
+      sha256 = "sha256-bpHT0dakcAMZRTz56RxkH72oQe1VbhEaHYx/ajdUBpM=";
     };
   };
   lombok = {
@@ -112,15 +112,15 @@
   };
   mermaid-ink = {
     pname = "mermaid-ink";
-    version = "588671e2c23bbe8ef61fac38f1cecf47fa0fafdd";
+    version = "9332f61ac0052fc68e1249e8d8a8a8dbeb9a3e82";
     src = fetchFromGitHub {
       owner = "jihchi";
       repo = "mermaid.ink";
-      rev = "588671e2c23bbe8ef61fac38f1cecf47fa0fafdd";
+      rev = "9332f61ac0052fc68e1249e8d8a8a8dbeb9a3e82";
       fetchSubmodules = false;
-      sha256 = "sha256-0RB3hgw0VcPqvHU/OR0C8520KyM7mCO3u9NtYlm1+Do=";
+      sha256 = "sha256-x1La/cKmRHnb1poWhItx6s38y0V0Mzo5lzKHWsxa6XY=";
     };
-    date = "2026-11-14";
+    date = "2026-11-28";
   };
   mermaid-live-editor = {
     pname = "mermaid-live-editor";
