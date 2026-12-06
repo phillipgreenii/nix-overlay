@@ -19,7 +19,7 @@ permissions:
 
 jobs:
   update-flakes:
-    uses: phillipgreenii/nix-repo-base/.github/workflows/update-flakes-reusable.yml@c2a8b74f4597c865463326603c09b37ffea7830d # main
+    uses: phillipgreenii/nix-repo-base/.github/workflows/update-flakes-reusable.yml@1be2c21794da1fa8f1b5914083e5be28f990263e # main
     secrets: inherit
     with:
       automerge: rebase
