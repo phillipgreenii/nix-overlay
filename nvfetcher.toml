@@ -26,11 +26,11 @@ fetch.url = "https://github.com/logseq/logseq/releases/download/$ver/Logseq-darw
 # quarterly release with nvchecker's `manual` source (`src.manual`), so the
 # nightly updater never auto-bumps it — Eclipse releases are quarterly and each
 # bump is a deliberate, reviewed change. The download URL is a static literal
-# (the path embeds the release train `2026-06/R`, which does not map cleanly to
+# (the path embeds the release train `2026-12/R`, which does not map cleanly to
 # a `$ver` substitution). aarch64-darwin only.
 [eclipse-java]
-src.manual = "2026-06-R"
-fetch.url = "https://download.eclipse.org/technology/epp/downloads/release/2026-06/R/eclipse-java-2026-06-R-macosx-cocoa-aarch64.dmg"
+src.manual = "2026-12-R"
+fetch.url = "https://download.eclipse.org/technology/epp/downloads/release/2026-12/R/eclipse-java-2026-12-R-macosx-cocoa-aarch64.dmg"
 
 # Project Lombok's javaagent jar, baked into the composed Eclipse so JDT's ECJ
 # compiler recognizes Lombok annotations (see packages/eclipse-with-gradleimport).

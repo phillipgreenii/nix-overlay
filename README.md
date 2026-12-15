@@ -29,7 +29,7 @@ After that, `pkgs.phillipgreenii.bat-gherkin-syntax`, `pkgs.phillipgreenii.pint`
 | Name                                         | Platforms      | Source                                                                                                 |
 | -------------------------------------------- | -------------- | ------------------------------------------------------------------------------------------------------ |
 | `phillipgreenii.bat-gherkin-syntax`          | unix           | [keith-hall/SublimeGherkinSyntax](https://github.com/keith-hall/SublimeGherkinSyntax)                  |
-| `phillipgreenii.eclipse-java`                | aarch64-darwin | [Eclipse EPP 2026-06-R .dmg](https://download.eclipse.org/technology/epp/downloads/release/2026-06/R/) |
+| `phillipgreenii.eclipse-java`                | aarch64-darwin | [Eclipse EPP 2026-12-R .dmg](https://download.eclipse.org/technology/epp/downloads/release/2026-12/R/) |
 | `phillipgreenii.eclipse-gradleimport-plugin` | aarch64-darwin | (in this repo, `packages/eclipse-gradleimport-plugin`)                                                 |
 | `phillipgreenii.eclipse-with-gradleimport`   | aarch64-darwin | (composed: `eclipse-java` + `eclipse-gradleimport-plugin`)                                             |
 | `phillipgreenii.gh-stack`                    | unix           | [github/gh-stack](https://github.com/github/gh-stack) (also flat: `pkgs.gh-stack`)                     |

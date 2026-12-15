@@ -3,7 +3,7 @@
 Headless Eclipse application that registers a whole Gradle composite into a workspace without the
 GUI import wizard. SOURCE OF TRUTH is this directory (`GradleImportApp.java` +
 `META-INF/MANIFEST.MF` + `plugin.xml`), compiled by `default.nix` (javac against the Eclipse
-derivation's plugins jars, jdk17) and composed into Eclipse.app by
+derivation's plugins jars, jdk25) and composed into Eclipse.app by
 `packages/eclipse-with-gradleimport`. Productionized in epic `pg2-e1z4v`; notes extracted
 2026-08-17 from a bd memory.
 

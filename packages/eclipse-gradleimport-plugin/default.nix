@@ -1,7 +1,7 @@
 {
   lib,
   stdenv,
-  jdk17,
+  jdk25,
   unzip,
   eclipse-java,
 }:
@@ -12,10 +12,10 @@ stdenv.mkDerivation {
   # Source lives in-repo (this package dir); no nvfetcher-pinned `sources` entry.
   src = ./.;
 
-  # JavaSE-17 per the bundle manifest (Bundle-RequiredExecutionEnvironment).
+  # JavaSE-25 per the bundle manifest (Bundle-RequiredExecutionEnvironment).
   # unzip is used by the installCheck to read the packaged MANIFEST.MF.
   nativeBuildInputs = [
-    jdk17
+    jdk25
     unzip
   ];
 

@@ -32,10 +32,10 @@
   };
   eclipse-java = {
     pname = "eclipse-java";
-    version = "2026-06-R";
+    version = "2026-12-R";
     src = fetchurl {
-      url = "https://download.eclipse.org/technology/epp/downloads/release/2026-06/R/eclipse-java-2026-06-R-macosx-cocoa-aarch64.dmg";
-      sha256 = "sha256-w3B7LiarR9eZglhCVBqveXt/L9TAl1TJiSbl14kT5Ik=";
+      url = "https://download.eclipse.org/technology/epp/downloads/release/2026-12/R/eclipse-java-2026-12-R-macosx-cocoa-aarch64.dmg";
+      sha256 = "sha256-55ckYom4pJQTid7F8p8l+1beFGLnbCTnPNaUQHzP4Vg=";
     };
   };
   gh-stack = {
