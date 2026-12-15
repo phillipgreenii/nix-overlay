@@ -169,11 +169,11 @@
         "uv2nix": "uv2nix"
       },
       "locked": {
-        "lastModified": 1797267546,
-        "narHash": "sha256-Ssno8T8/MSIbHef5ujro40JJvSz6Hfi8BT1joS5EhfY=",
+        "lastModified": 1797336163,
+        "narHash": "sha256-wrIxZCa621MoiOE/yM6Ublxc6+QcMouAFGDn5Wbx1Ao=",
         "owner": "phillipgreenii",
         "repo": "nix-repo-base",
-        "rev": "2dc12c7a731c607efaa12f6223ef7fc8ce8641d3",
+        "rev": "0af720ee3e1af2fc8d39ed9ffcaa7dcdfb514421",
         "type": "github"
       },
       "original": {
