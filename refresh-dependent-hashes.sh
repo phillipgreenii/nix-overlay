@@ -91,7 +91,6 @@ declare -gA BUILD_ATTRS=(
   ["bat-gherkin-syntax"]="bat-gherkin-syntax"
   ["bunny"]="yaziPlugins-bunny"
   ["eclipse-java"]="eclipse-java eclipse-with-gradleimport"
-  ["gh-stack"]="gh-stack"
   ["glowm"]="glowm"
   ["gomu"]="gomu"
   ["icons-brew"]="yaziPlugins-icons-brew"
@@ -110,7 +109,6 @@ declare -gA BUILD_ATTRS=(
 # entries: the fixed-output hash literal that depends on the key's source, and
 # the package to build to recompute it.
 declare -gA HASH_DEPS=(
-  ["gh-stack"]="packages/gh-stack/default.nix:vendorHash:gh-stack"
   ["glowm"]="packages/glowm/default.nix:vendorHash:glowm"
   ["gomu"]="packages/gomu/default.nix:vendorHash:gomu"
   ["mermaid-ink"]="packages/mermaid-ink/default.nix:hash:mermaid-ink"

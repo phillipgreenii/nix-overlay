@@ -38,17 +38,6 @@
       sha256 = "sha256-55ckYom4pJQTid7F8p8l+1beFGLnbCTnPNaUQHzP4Vg=";
     };
   };
-  gh-stack = {
-    pname = "gh-stack";
-    version = "v0.2.1";
-    src = fetchFromGitHub {
-      owner = "github";
-      repo = "gh-stack";
-      rev = "v0.2.1";
-      fetchSubmodules = false;
-      sha256 = "sha256-Mq4jAqeSHDuCiDYSa40okrq06UhC3dZGjgCXJKMbgzU=";
-    };
-  };
   glowm = {
     pname = "glowm";
     version = "v0.4.0";

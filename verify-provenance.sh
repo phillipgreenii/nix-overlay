@@ -39,7 +39,7 @@
 #                  CHECKSUM_FILES below exists. No REPOS entry (only
 #                  verify_attestation consults it).
 #
-# Git-source packages (tmux-*, bat-gherkin-syntax, pint, gh-stack, bunny,
+# Git-source packages (tmux-*, bat-gherkin-syntax, pint, bunny,
 # icons-brew) use method
 # `git-source` — explicitly skipped because the nvfetcher-pinned SHA is the
 # integrity. (pint is a rev-pinned fetchFromGitHub source repackaged with
@@ -83,7 +83,6 @@ declare -A METHODS=(
   ["mdr-rs"]="git-source"
   ["mermaid-ink"]="git-source"
   ["mermaid-live-editor"]="git-source"
-  ["gh-stack"]="git-source"
   ["bunny"]="git-source"
   ["icons-brew"]="git-source"
 )

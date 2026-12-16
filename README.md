@@ -32,7 +32,6 @@ After that, `pkgs.phillipgreenii.bat-gherkin-syntax`, `pkgs.phillipgreenii.pint`
 | `phillipgreenii.eclipse-java`                | aarch64-darwin | [Eclipse EPP 2026-12-R .dmg](https://download.eclipse.org/technology/epp/downloads/release/2026-12/R/) |
 | `phillipgreenii.eclipse-gradleimport-plugin` | aarch64-darwin | (in this repo, `packages/eclipse-gradleimport-plugin`)                                                 |
 | `phillipgreenii.eclipse-with-gradleimport`   | aarch64-darwin | (composed: `eclipse-java` + `eclipse-gradleimport-plugin`)                                             |
-| `phillipgreenii.gh-stack`                    | unix           | [github/gh-stack](https://github.com/github/gh-stack) (also flat: `pkgs.gh-stack`)                     |
 | `phillipgreenii.glowm`                       | unix           | [atani/glowm](https://github.com/atani/glowm)                                                          |
 | `phillipgreenii.gomu`                        | unix           | [sivchari/gomu](https://github.com/sivchari/gomu)                                                      |
 | `phillipgreenii.logseq`                      | aarch64-darwin | [logseq/logseq](https://github.com/logseq/logseq) (arm64 `.dmg`)                                       |
@@ -93,11 +92,10 @@ Per-upstream method assignment (the `METHODS` table; audit dates are those recor
 | `mdr-rs`                                | `git-source`                   | 2026-06-18 | Skipped by design: the nvfetcher-pinned commit SHA is the integrity proof.                                                                                                                                         |
 | `mermaid-ink`                           | `git-source`                   | 2026-06-18 | Skipped by design: the nvfetcher-pinned commit SHA is the integrity proof.                                                                                                                                         |
 | `mermaid-live-editor`                   | `git-source`                   | 2026-06-18 | Skipped by design: the nvfetcher-pinned commit SHA is the integrity proof.                                                                                                                                         |
-| `gh-stack`                              | `git-source`                   | 2026-06-18 | Skipped by design: the nvfetcher-pinned commit SHA is the integrity proof.                                                                                                                                         |
 | `bunny`                                 | `git-source`                   | 2026-06-18 | Skipped by design: the nvfetcher-pinned commit SHA is the integrity proof.                                                                                                                                         |
 | `icons-brew`                            | `git-source`                   | 2026-06-18 | Skipped by design: the nvfetcher-pinned commit SHA is the integrity proof.                                                                                                                                         |
 
-`pint`, `glowm`, `gomu` and `gh-stack` are `fetchFromGitHub` sources repackaged with `buildGoModule`; there is no release binary to attest. `mermaid-live-editor` tracks the upstream `develop` branch head, since upstream publishes no tags.
+`pint`, `glowm` and `gomu` are `fetchFromGitHub` sources repackaged with `buildGoModule`; there is no release binary to attest. `mermaid-live-editor` tracks the upstream `develop` branch head, since upstream publishes no tags.
 
 When an upstream's release pipeline changes (publishes/withdraws attestation or checksums), its `METHODS` entry at the top of `verify-provenance.sh` MUST be re-audited. Search for the key's "audit <date>" line in that file's header to find its config block.
 

@@ -26,7 +26,7 @@ State at HEAD on 2026-10-28:
   chunk-6 tidy (`docs/superpowers/specs/2026-06-18-chunk6-trust-and-tidy-design.md`, finding S6).
 - **The cost premise is weaker than the deepdive stated.** Of the packages in `packages/`, `cmux`,
   `eclipse-java` and `logseq` unpack a `.dmg` with `7zz` (seconds of CPU, no compile), and the plugin
-  and syntax packages are fetch and install. The from-source builds are `gh-stack`, `glowm`, `gomu` and
+  and syntax packages are fetch and install. The from-source builds are `glowm`, `gomu` and
   `pint` (Go) and `mdr-rs` (Rust). Those are the only packages a cache would save real time on, and all
   of them are ordinary Go or Rust builds (no build time was measured for this ADR).
 - **No prior ruling against a cache was found.** `bd search` for "binary cache", "cachix" and

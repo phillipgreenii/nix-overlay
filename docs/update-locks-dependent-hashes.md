@@ -143,7 +143,6 @@ pnpm/npm/yarn fetch, or cargo lock MUST be in `HASH_DEPS` or `MANUAL_DEPS`.
 
 | nvfetcher key         | File                                       | Literal      | Kind                        |
 | --------------------- | ------------------------------------------ | ------------ | --------------------------- |
-| `gh-stack`            | `packages/gh-stack/default.nix`            | `vendorHash` | `buildGoModule` vendor tree |
 | `glowm`               | `packages/glowm/default.nix`               | `vendorHash` | `buildGoModule` vendor tree |
 | `gomu`                | `packages/gomu/default.nix`                | `vendorHash` | `buildGoModule` vendor tree |
 | `pint`                | `packages/pint/default.nix`                | `vendorHash` | `buildGoModule` vendor tree |

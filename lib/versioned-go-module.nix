@@ -16,7 +16,7 @@
 # per-version list to prune as that happens.
 #
 # Scope: this is for the plain `buildGoModule` + `vendorHash` family used by
-# nix-overlay's third-party Go repackages (pint, gh-stack, glowm, gomu, ...).
+# nix-overlay's third-party Go repackages (pint, glowm, gomu, ...).
 # It is unrelated to phillipgreenii-nix-repo-base's `mkGoApp`/`mkGoBinary`
 # (gomod2nix-engine, first-party Go apps) -- see that repo's CLAUDE.md,
 # "Go packages (mkGoApp / mkGoBinary)": raw buildGoModule packages that don't

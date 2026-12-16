@@ -30,7 +30,7 @@ repository's CI cannot warm the consumer's cache. The pre-build MUST run against
 
 ## Decision
 
-The overlay's from-source packages (`mdr-rs`, `gh-stack`, `glowm`, `gomu`, `pint`, and any later
+The overlay's from-source packages (`mdr-rs`, `glowm`, `gomu`, `pint`, and any later
 addition that compiles) MUST be pre-built on the consumer's builder, against the consumer's updated
 `flake.lock`, after a nixpkgs bump and before the apply that needs them. The existing Attic `watch-store`
 service then publishes the outputs, so no new cache, secret or consumer substituter configuration is
