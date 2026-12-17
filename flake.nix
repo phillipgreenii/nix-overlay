@@ -86,6 +86,9 @@
                   echo "run-unit-tests: pg-test-runner not found on PATH. Provision it via the home-manager profile (phillipg-nix-repo-base pg-test-runner module) before committing -- this hook MUST NOT skip silently." >&2
                   exit 11
                 fi
+                # No hook stage (commit-time or pre-land) runs -race; a caller-set
+                # PG_TEST_RUNNER_RACE wins and a direct pg-test-runner run keeps it.
+                export PG_TEST_RUNNER_RACE="''${PG_TEST_RUNNER_RACE:-0}"
                 exec pg-test-runner --labels unit --files "$@"
               '';
             }
