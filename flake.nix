@@ -136,7 +136,6 @@
           versionSmokeTests = {
             glowm = { };
             gomu.command = "gomu version";
-            mdr-rs.command = "mdr --version";
             pint.command = "pint version";
           };
           versionChecks = pkgs.lib.mapAttrs' (
@@ -422,7 +421,6 @@
               bat-gherkin-syntax
               glowm
               gomu
-              mdr-rs
               mermaid-ink
               mermaid-live-editor
               pint
@@ -451,18 +449,6 @@
           legacyPackages = {
             yaziPlugins = { inherit (extended.yaziPlugins) icons-brew bunny; };
 
-            # Opt-in integration suites (ADR 0024 in nix-repo-base): built by
-            # name (`nix build .#integration-checks.<name>`), NOT under `checks`,
-            # so `nix flake check` neither builds nor evaluates them (V-4).
-            integration-checks = pkgs.lib.optionalAttrs pkgs.stdenv.hostPlatform.isLinux {
-              # NixOS VM: mdr --backend gui (egui) and --backend web (webview) each open a
-              # window (Xvfb + mesa llvmpipe via hardware.graphics) with no
-              # dlopen / missing-library error. Needs /dev/kvm to be fast.
-              mdr-gui-backends-vm-test = import ./tests/vm/mdr-gui-backends.nix {
-                inherit pkgs;
-                mdr = config.packages.mdr-rs;
-              };
-            };
           };
         };
 
@@ -509,9 +495,6 @@
               bat-gherkin-syntax = final.callPackage ./packages/bat-gherkin-syntax { inherit sources; };
               glowm = final.callPackage ./packages/glowm { inherit sources; };
               gomu = final.callPackage ./packages/gomu { inherit sources; };
-              # Cross-platform (darwin + linux); the linux-only buildInputs live
-              # in packages/mdr-rs/default.nix and self-gate on hostPlatform.
-              mdr-rs = final.callPackage ./packages/mdr-rs { inherit sources; };
               mermaid-ink = final.callPackage ./packages/mermaid-ink { inherit sources; };
               mermaid-live-editor = final.callPackage ./packages/mermaid-live-editor { inherit sources; };
               pint = final.callPackage ./packages/pint { inherit sources; };

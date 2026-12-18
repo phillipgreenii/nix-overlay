@@ -155,9 +155,7 @@ are NOT source bumps, so refresh by hand with `--force <key>`.
 
 ### Verified, held on failure, not refreshed (`MANUAL_DEPS`)
 
-| nvfetcher key | File                         | Why it is not refreshed                                                                                                    |
-| ------------- | ---------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| `mdr-rs`      | `packages/mdr-rs/Cargo.lock` | Hand-copied copy of upstream's lock (`cargoLock.lockFile`), not a hash. A bump that breaks it fails the build and is held. |
+No package uses it today; the table is empty after `mdr-rs` was removed. The mechanism stays for a later hand-copied lock file.
 
 ### No dependent hash; build-verified only (`BUILD_ATTRS`)
 

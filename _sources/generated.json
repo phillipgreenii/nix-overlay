@@ -149,27 +149,6 @@
         },
         "version": "1.18.48"
     },
-    "mdr-rs": {
-        "cargoLock": null,
-        "date": null,
-        "extract": null,
-        "name": "mdr-rs",
-        "passthru": null,
-        "pinned": false,
-        "src": {
-            "deepClone": false,
-            "fetchSubmodules": false,
-            "leaveDotGit": false,
-            "name": null,
-            "owner": "CleverCloud",
-            "repo": "mdr",
-            "rev": "v0.6.1",
-            "sha256": "sha256-/jnjfcw+CqHMrz+QNDQ+zVbQmFLB1MooUDzq8ADCY5U=",
-            "sparseCheckout": [],
-            "type": "github"
-        },
-        "version": "v0.6.1"
-    },
     "mermaid-ink": {
         "cargoLock": null,
         "date": "2026-11-28",

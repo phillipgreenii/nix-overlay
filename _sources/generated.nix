@@ -88,17 +88,6 @@
       sha256 = "sha256-hUd6RlXrssB0qQmc+3Sb5FREn+5WTUKCYQ3xuF98UIs=";
     };
   };
-  mdr-rs = {
-    pname = "mdr-rs";
-    version = "v0.6.1";
-    src = fetchFromGitHub {
-      owner = "CleverCloud";
-      repo = "mdr";
-      rev = "v0.6.1";
-      fetchSubmodules = false;
-      sha256 = "sha256-/jnjfcw+CqHMrz+QNDQ+zVbQmFLB1MooUDzq8ADCY5U=";
-    };
-  };
   mermaid-ink = {
     pname = "mermaid-ink";
     version = "9332f61ac0052fc68e1249e8d8a8a8dbeb9a3e82";

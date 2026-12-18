@@ -96,7 +96,6 @@ declare -gA BUILD_ATTRS=(
   ["icons-brew"]="yaziPlugins-icons-brew"
   ["logseq"]="logseq"
   ["lombok"]="eclipse-with-gradleimport"
-  ["mdr-rs"]="mdr-rs"
   ["mermaid-ink"]="mermaid-ink"
   ["mermaid-live-editor"]="mermaid-live-editor"
   ["pint"]="pint"
@@ -120,7 +119,6 @@ declare -gA HASH_DEPS=(
 # not refreshed here: a hand-copied upstream lock file. A bump that breaks it
 # fails the VERIFY build and is HELD (never landed).
 declare -gA MANUAL_DEPS=(
-  ["mdr-rs"]="packages/mdr-rs/Cargo.lock"
 )
 
 # nvfetcher key -> "<flake input>:<file>": the source's version MUST equal the
