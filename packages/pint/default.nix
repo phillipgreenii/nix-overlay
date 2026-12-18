@@ -10,7 +10,7 @@ let
   version = lib.removePrefix "v" sources.pint.version;
 
   # pint v0.88.0's go.mod requires go >= 1.27.0; nixpkgs' default `go` (via
-  # buildGoModule) is still 1.26.x on this branch and GOTOOLCHAIN=local blocks
+  # buildGoModule) was 1.26.x on 26.05 (26.11 ships 1.27.x) and GOTOOLCHAIN=local blocks
   # auto-fetching a newer toolchain during the sandboxed build. Declare the
   # go.mod minimum here and let buildGoModuleFor (tc-32sf5,
   # lib/versioned-go-module.nix) resolve the matching buildGoNNNModule,

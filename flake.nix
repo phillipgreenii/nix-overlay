@@ -2,7 +2,7 @@
   description = "Third-party Nix packages absent from or outdated in nixpkgs";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-26.05-darwin";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-26.11";
     phillipgreenii-nix-base = {
       url = "github:phillipgreenii/nix-repo-base";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -34,11 +34,10 @@
       ...
     }:
     flake-parts.lib.mkFlake { inherit inputs; } {
-      # Mirror flake-utils.lib.defaultSystems verbatim — do NOT drop x86_64-darwin.
+      # flake-utils.lib.defaultSystems minus x86_64-darwin, which nixpkgs 26.11 dropped.
       systems = [
         "aarch64-darwin"
         "aarch64-linux"
-        "x86_64-darwin"
         "x86_64-linux"
       ];
 

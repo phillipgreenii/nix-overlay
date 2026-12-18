@@ -64,7 +64,7 @@ rustPlatform.buildRustPackage {
   ];
 
   # Darwin needs no buildInputs: `darwin.apple_sdk` was removed from nixpkgs
-  # (throws in this repo's pinned nixpkgs-26.05-darwin); nixpkgs' own
+  # (it throws in nixpkgs since 26.05); nixpkgs' own
   # migration guidance is to drop such references outright, since the
   # default SDK already provides WebKit/AppKit/CoreServices for the
   # webview/egui backends.

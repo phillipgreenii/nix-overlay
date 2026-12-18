@@ -2,13 +2,13 @@
 # minimum, instead of hand-editing `buildGoModule` -> `buildGoNNNModule`
 # (and re-hashing vendorHash) every time nixpkgs' bundled default `go` falls
 # behind a package's requirement -- as happened with pint v0.88.0 (go.mod
-# `go 1.27.0`) against this branch's default go 1.26.7, under
+# `go 1.27.0`) against nixpkgs-26.05's default go 1.26.7, under
 # GOTOOLCHAIN=local which blocks the sandboxed build from self-fetching a
 # newer toolchain.
 #
 # nixpkgs ships one buildGoNNNModule per go release still carried on the
 # pinned branch (e.g. buildGo123Module/buildGo125Module/buildGo126Module/
-# buildGo127Module on nixpkgs-26.05) -- at least two are available side by
+# buildGo127Module on nixpkgs-26.05; buildGo126Module/buildGo127Module on 26.11) -- at least two are available side by
 # side by construction, so different packages here may legitimately pin
 # different minimums at the same time. A package falls off an older pin by
 # bumping its own `goVersion` (or dropping the argument entirely once
