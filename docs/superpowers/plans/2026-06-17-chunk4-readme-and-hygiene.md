@@ -90,7 +90,7 @@ If the stale step file is already gone (e.g. someone cleaned it incidentally), S
 
 Use the Write tool to create `/home/tcadmin/workspace/nix-overlay-chunk1/README.md` with the following exact contents (no leading blank line; the file starts with `# phillipgreenii-nix-overlay`).
 
-The outer fence below uses **four** backticks (````markdown`) precisely so the inner triple-backtick `nix` fences inside the README don't close it. In the final `README.md` file, the fences are all three backticks at column 0 — no four-backtick fences. Strip the outermost four-backtick wrapper when writing.
+The outer fence below uses **four** backticks (opening with the word `markdown`) precisely so the inner triple-backtick `nix` fences inside the README don't close it. In the final `README.md` file, the fences are all three backticks at column 0 — no four-backtick fences. Strip the outermost four-backtick wrapper when writing.
 
 ````markdown
 # phillipgreenii-nix-overlay
