@@ -1,9 +1,26 @@
 # Pre-build the overlay's from-source packages after a nixpkgs bump
 
-**Status**: Proposed
+**Status**: Rejected
 **Date**: 2026-11-23
-**Deciders**: Phillip Green II (acknowledgement pending); drafted by an agent
-**Supersedes**: [ADR 0003](0003-no-binary-cache-for-consumers.md)
+**Deciders**: Rejected as a delegated decision on 2026-12-26 by an agent session acting under the operator's instruction that decisions aligned with existing standards or easily reverted may be approved; not a personal sign-off by Phillip Green II, who can overturn it. Drafted by an agent.
+**Supersedes**: none (this ADR was rejected, so [ADR 0003](0003-no-binary-cache-for-consumers.md) stands)
+
+## Rejection
+
+Rejected on 2026-12-26 as a delegated decision: an agent session made it under the operator's instruction
+that a decision waiting on approval, if it aligns with existing standards or is very easily reverted, may
+be approved. It is not a personal sign-off by Phillip Green II, who can overturn it.
+
+- The only measured cost behind this proposal was the 30+ minute `mdr-rs` compile. The `mdr-rs` package was
+  removed from this repository on 2026-12-18 (commit "Remove the mdr-rs package").
+- The packages still built from source are `glowm`, `gomu` and `pint` (Go), and no slow build of them is
+  recorded.
+- So the pre-build step MUST NOT be built, and [ADR 0003](0003-no-binary-cache-for-consumers.md) is in
+  force again. The change is documentation only and a revert undoes it.
+- This question SHOULD be reopened with a new ADR if a remaining or new from-source package is measured to
+  dominate an apply.
+
+The text below is the original proposal, kept for the record.
 
 ## Context
 

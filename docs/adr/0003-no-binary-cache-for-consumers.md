@@ -1,6 +1,6 @@
 # No binary cache for consumers (for now)
 
-**Status**: Superseded by [ADR 0004](0004-pre-build-from-source-packages-after-nixpkgs-bump.md)
+**Status**: Accepted
 **Date**: 2026-10-28
 **Deciders**: Phillip Green II (acknowledgement pending); drafted by an agent under bead pg2-7t8zys
 **Bead**: pg2-7t8zys (also tracked as pg2-od2h0x, deep review finding U6)
@@ -53,7 +53,7 @@ Constraints that bound any implementation:
 
 This repository MUST NOT publish a binary cache at this time. The cost (an external service or a
 self-hosted host, a signing or write secret, and consumer configuration in four repos) is larger than
-the saving (a few minutes of local compile for five from-source packages, rebuilt only when their
+the saving (a few minutes of local compile for three from-source packages, rebuilt only when their
 version bumps).
 
 CI MUST continue to build every package (T1), because that is what makes a later cache cheap to add.
@@ -87,7 +87,7 @@ flowchart TD
 This ADR SHOULD be revisited when any of these becomes true:
 
 1. A from-source package whose build takes noticeably long (for example a large Rust, Electron or
-   LLVM-dependent package) is added, or `mdr-rs` or a Go package grows to do so.
+   LLVM-dependent package) is added, or a Go package grows to do so.
 2. A consumer's `pn workspace build` repeatedly shows the overlay's packages as the dominant local build
    cost (measure it first; this ADR has no measurement).
 3. The operator provides, or approves the cost of, a cache host or hosted account and accepts the
@@ -108,7 +108,7 @@ When revisiting, a new ADR SHOULD supersede this one rather than edit it.
 
 ### Negative
 
-- Consumers keep compiling the five from-source packages locally after each version bump.
+- Consumers keep compiling the three from-source packages locally after each version bump.
 
 ### Neutral
 
